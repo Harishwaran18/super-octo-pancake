@@ -36,18 +36,19 @@ htmlcov/
 *.mkv
 !assets/*.gif
 
-# Datasets (download locally, never commit)
-data/
-datasets/
-EndoVis*/
-CholecTrack*/
-m2cai16*/
-AutoLaparo*/
+# Datasets (download locally, never commit; anchored to repo root so that
+# source packages such as src/surgtrack/datasets are not ignored)
+/data/
+/datasets/
+/EndoVis*/
+/CholecTrack*/
+/m2cai16*/
+/AutoLaparo*/
 
 # Runs & logs
-runs/
-outputs/
-logs/
+/runs/
+/outputs/
+/logs/
 *.jsonl
 
 # OS & IDE
