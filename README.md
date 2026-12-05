@@ -6,7 +6,6 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
 [![CI](https://github.com/Harishwaran18/super-octo-pancake/actions/workflows/ci.yml/badge.svg)](https://github.com/Harishwaran18/super-octo-pancake/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/Harishwaran18/super-octo-pancake/actions/workflows/codeql.yml/badge.svg)](https://github.com/Harishwaran18/super-octo-pancake/actions/workflows/codeql.yml)
-[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Harishwaran18/super-octo-pancake/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Harishwaran18/super-octo-pancake)
 [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit)](.pre-commit-config.yaml)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 

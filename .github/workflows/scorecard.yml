@@ -4,8 +4,7 @@ on:
   branch_protection_rule:
   schedule:
     - cron: "30 1 * * 6"
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 permissions: read-all
 
@@ -13,6 +12,9 @@ jobs:
   analysis:
     name: Scorecard analysis
     runs-on: ubuntu-latest
+    # gcr.io occasionally rejects the action image pull for upstream billing
+    # reasons. Do not let that block the repository's other checks.
+    continue-on-error: true
     permissions:
       security-events: write
       id-token: write
