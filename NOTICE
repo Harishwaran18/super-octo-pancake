@@ -1,0 +1,16 @@
+SurgTrack
+Copyright 2026 SurgTrack Contributors
+
+This software is provided for research, engineering prototyping, and
+pre-clinical evaluation only. It is NOT a cleared or approved medical device
+(FDA 510(k)/De Novo/PMA, EU MDR, or equivalent) and must NOT be used as the
+sole basis for clinical diagnosis, intraoperative decision-making, or
+autonomous surgical control without appropriate regulatory validation.
+
+Dataset Attribution:
+- EndoVis 2017 / 2018 Robotic Instrument Segmentation Challenges (MICCAI)
+- CholecTrack20 Multi-Perspective Surgical Tool Tracking Dataset (CAMMA / IHU Strasbourg)
+- m2cai16-tool-locations (MICCAI M2CAI 2016)
+- AutoLaparo (Multi-Task Laparoscopic Hysterectomy Dataset)
+Please comply with each dataset's respective academic/commercial license when
+downloading or training on third-party surgical video datasets.

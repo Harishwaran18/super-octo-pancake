@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use SurgTrack in your research or surgical robotics benchmarks, please cite it as below."
+title: "SurgTrack: Real-Time Occlusion-Resilient Surgical Tool Tracking and Instrument Counting"
+version: 0.1.0
+date-released: 2026-12-04
+license: Apache-2.0
+authors:
+  - family-names: "SurgTrack Contributors"
+    given-names: "Open Surgical AI"
+keywords:
+  - surgical-ai
+  - surgical-robotics
+  - multi-object-tracking
+  - yolov8-seg
+  - bytetrack
+  - re-identification
+  - instrument-counting
+  - endovis
+  - cholectrack

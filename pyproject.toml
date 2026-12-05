@@ -1,0 +1,113 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "surgtrack"
+version = "0.1.0"
+description = "Real-time YOLOv8-seg + ByteTrack + Transformer Re-ID surgical tool tracking and instrument counting safety system"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "SurgTrack Contributors" },
+]
+keywords = [
+  "surgical-ai",
+  "surgical-robotics",
+  "multi-object-tracking",
+  "yolov8-seg",
+  "bytetrack",
+  "re-identification",
+  "instrument-counting",
+  "tensorrt",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Healthcare Industry",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = [
+  "numpy>=1.24.0",
+  "scipy>=1.10.0",
+  "pyyaml>=6.0",
+  "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+vision = [
+  "torch>=2.1.0",
+  "torchvision>=0.16.0",
+  "ultralytics>=8.1.0",
+  "opencv-python>=4.8.0",
+]
+export = [
+  "onnx>=1.15.0",
+  "onnxruntime-gpu>=1.17.0",
+]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.4.0",
+  "mypy>=1.9.0",
+  "types-PyYAML>=6.0.12",
+]
+
+[project.urls]
+Homepage = "https://github.com/Harishwaran18/super-octo-pancake"
+Repository = "https://github.com/Harishwaran18/super-octo-pancake"
+Issues = "https://github.com/Harishwaran18/super-octo-pancake/issues"
+Changelog = "https://github.com/Harishwaran18/super-octo-pancake/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/Harishwaran18/super-octo-pancake/tree/main/docs"
+
+[project.scripts]
+surgtrack-run = "surgtrack.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+surgtrack = ["py.typed"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.coverage.run]
+source = ["surgtrack"]
+branch = true
+omit = ["*/tests/*"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+exclude_lines = [
+  "pragma: no cover",
+  "if TYPE_CHECKING:",
+  "if __name__ == .__main__.:",
+]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true

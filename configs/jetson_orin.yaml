@@ -1,0 +1,47 @@
+# SurgTrack Edge OR Profile — NVIDIA Jetson Orin (15+ FPS Target)
+profile_name: jetson-orin-15fps
+frame_width: 1280
+frame_height: 720
+
+detector:
+  backend: tensorrt
+  weights_path: weights/yolov8n-seg-surgtrack-int8.engine
+  imgsz: 512
+  conf_threshold: 0.28
+  iou_threshold: 0.50
+  half: true
+  device: cuda:0
+  max_det: 12
+
+reid:
+  enabled: true
+  weights_path: weights/surgtrack-reid-vit.onnx
+  embed_dim: 128
+  crop_size: 96
+  patch_size: 16
+  num_heads: 4
+  num_layers: 2
+  ema_alpha: 0.85
+  max_cosine_distance: 0.36
+  conditional_only: true
+
+tracker:
+  high_conf_thresh: 0.55
+  low_conf_thresh: 0.22
+  iou_match_thresh: 0.28
+  low_iou_match_thresh: 0.18
+  min_hits: 2
+  max_occlusion_frames: 90
+  reid_spatial_gate_px: 300.0
+  class_smoothing_window: 8
+  velocity_damping: 0.86
+
+safety:
+  enabled: true
+  fps: 15.0
+  exit_margin_px: 36.0
+  outward_velocity_thresh: 1.2
+  occlusion_warning_frames: 24
+  missing_alarm_frames: 60
+  min_track_age_for_inventory: 4
+  audit_log_path: runs/orin_safety_audit.jsonl

@@ -1,0 +1,55 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.md"
+          - "docs/**"
+          - "LICENSE"
+          - "NOTICE"
+
+ci:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/**"
+
+dependencies:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "pyproject.toml"
+          - "requirements*.txt"
+          - "MANIFEST.in"
+
+docker:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "Dockerfile"
+          - ".dockerignore"
+
+tracker:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "src/surgtrack/tracker/**"
+
+reid:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "src/surgtrack/reid/**"
+
+safety:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "src/surgtrack/safety/**"
+
+datasets:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "src/surgtrack/datasets/**"
+
+detector:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "src/surgtrack/detector/**"
+
+tests:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "tests/**"

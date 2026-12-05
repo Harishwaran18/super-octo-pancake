@@ -1,0 +1,15 @@
+# Default owner for everything in the repository.
+* @Harishwaran18
+
+# Component-level ownership. The last matching pattern wins.
+/.github/                  @Harishwaran18
+/docs/                     @Harishwaran18
+/configs/                  @Harishwaran18
+/src/surgtrack/datasets/   @Harishwaran18
+/src/surgtrack/detector/   @Harishwaran18
+/src/surgtrack/eval/       @Harishwaran18
+/src/surgtrack/export/     @Harishwaran18
+/src/surgtrack/reid/       @Harishwaran18
+/src/surgtrack/safety/     @Harishwaran18
+/src/surgtrack/tracker/    @Harishwaran18
+/tests/                    @Harishwaran18

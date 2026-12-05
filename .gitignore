@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & linters
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Model weights, engines & large media
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+*.plan
+*.mp4
+*.avi
+*.mkv
+!assets/*.gif
+
+# Datasets (download locally, never commit)
+data/
+datasets/
+EndoVis*/
+CholecTrack*/
+m2cai16*/
+AutoLaparo*/
+
+# Runs & logs
+runs/
+outputs/
+logs/
+*.jsonl
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.zip

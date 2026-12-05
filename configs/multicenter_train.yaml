@@ -1,0 +1,27 @@
+# Multi-Center Training Manifest (EndoVis17/18 + CholecTrack20 + m2cai16 + AutoLaparo)
+# Used by scripts/train_detector.py and scripts/train_reid.py
+path: ./datasets/surgtrack_multicenter
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: bipolar_forceps
+  1: prograsp_forceps
+  2: large_needle_driver
+  3: monopolar_curved_scissors
+  4: ultrasound_suction_irrigator
+  5: clip_applier
+  6: grasper_retractor
+
+# Surgical domain augmentation recipe (electrocautery smoke, specular glare, color shift)
+augmentations:
+  hsv_h: 0.025
+  hsv_s: 0.45
+  hsv_v: 0.35
+  degrees: 15.0
+  translate: 0.10
+  scale: 0.35
+  fliplr: 0.50
+  mosaic: 0.50
+  copy_paste: 0.25  # Synthesizes overlapping tool-on-tool occlusions

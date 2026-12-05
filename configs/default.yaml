@@ -1,0 +1,47 @@
+# SurgTrack Default Profile — NVIDIA RTX 4060 (30+ FPS Target)
+profile_name: rtx4060-30fps
+frame_width: 1280
+frame_height: 720
+
+detector:
+  backend: ultralytics
+  weights_path: weights/yolov8n-seg-surgtrack-fp16.engine
+  imgsz: 640
+  conf_threshold: 0.25
+  iou_threshold: 0.50
+  half: true
+  device: cuda:0
+  max_det: 16
+
+reid:
+  enabled: true
+  weights_path: weights/surgtrack-reid-vit.pt
+  embed_dim: 128
+  crop_size: 128
+  patch_size: 16
+  num_heads: 4
+  num_layers: 2
+  ema_alpha: 0.85
+  max_cosine_distance: 0.35
+  conditional_only: true
+
+tracker:
+  high_conf_thresh: 0.55
+  low_conf_thresh: 0.20
+  iou_match_thresh: 0.30
+  low_iou_match_thresh: 0.20
+  min_hits: 2
+  max_occlusion_frames: 150
+  reid_spatial_gate_px: 280.0
+  class_smoothing_window: 10
+  velocity_damping: 0.88
+
+safety:
+  enabled: true
+  fps: 30.0
+  exit_margin_px: 36.0
+  outward_velocity_thresh: 1.0
+  occlusion_warning_frames: 45
+  missing_alarm_frames: 120
+  min_track_age_for_inventory: 5
+  audit_log_path: runs/safety_audit.jsonl
